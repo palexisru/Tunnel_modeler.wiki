@@ -1,3 +1,3 @@
 Информационное - вид [[страниц|simbols]], описывающий передачу информации в предметной области
 
-![](https://ic.pics.livejournal.com/palex/22359553/90593/90593_original.png)
+![](https://ic.pics.livejournal.com/palex/22359553/90593/90593_original.png) *?
